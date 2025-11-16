@@ -1,0 +1,41 @@
+{
+  "files": {
+    "main.css": "/Online-Shop-React-AND-Tailwind/static/css/main.e0bb6f27.css",
+    "main.js": "/Online-Shop-React-AND-Tailwind/static/js/main.b65731b4.js",
+    "static/js/453.4348f2cd.chunk.js": "/Online-Shop-React-AND-Tailwind/static/js/453.4348f2cd.chunk.js",
+    "static/media/smartwatch2-removebg-preview.png": "/Online-Shop-React-AND-Tailwind/static/media/smartwatch2-removebg-preview.9bc873db942b07aba006.png",
+    "static/media/headphone.png": "/Online-Shop-React-AND-Tailwind/static/media/headphone.6abce47d92bd0cd186c1.png",
+    "static/media/bootstrap-icons.woff?": "/Online-Shop-React-AND-Tailwind/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/macbook.png": "/Online-Shop-React-AND-Tailwind/static/media/macbook.4cca2e0e286afbff0db2.png",
+    "static/media/bootstrap-icons.woff2?": "/Online-Shop-React-AND-Tailwind/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/vr.png": "/Online-Shop-React-AND-Tailwind/static/media/vr.8e6768c52dc1a63084d6.png",
+    "static/media/dark-mode-button.png": "/Online-Shop-React-AND-Tailwind/static/media/dark-mode-button.c5b620c1550b3c201b56.png",
+    "static/media/light-mode-button.png": "/Online-Shop-React-AND-Tailwind/static/media/light-mode-button.9ed4504ff522dfde699a.png",
+    "static/media/speaker.png": "/Online-Shop-React-AND-Tailwind/static/media/speaker.d75fb146ae53a0dc281f.png",
+    "static/media/p-3.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-3.2c45dfca4ec9a5fd0683.jpg",
+    "static/media/blog-3.jpg": "/Online-Shop-React-AND-Tailwind/static/media/blog-3.c642cad1341f58c8791c.jpg",
+    "static/media/p-5.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-5.be2eac8856b1d40b9faf.jpg",
+    "static/media/p-1.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-1.d711f76201ef2f9dbd43.jpg",
+    "static/media/p-4.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-4.d711f76201ef2f9dbd43.jpg",
+    "static/media/p-2.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-2.97267b1969c49df46be4.jpg",
+    "static/media/p-9.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-9.a3b781c9e6029f256189.jpg",
+    "static/media/p-7.jpg": "/Online-Shop-React-AND-Tailwind/static/media/p-7.b1eca2de3355b34981eb.jpg",
+    "static/media/blog-2.jpg": "/Online-Shop-React-AND-Tailwind/static/media/blog-2.fe42d2e289717666edec.jpg",
+    "static/media/blog-1.jpg": "/Online-Shop-React-AND-Tailwind/static/media/blog-1.19fa53c49eb4e48da165.jpg",
+    "static/media/gaming.png": "/Online-Shop-React-AND-Tailwind/static/media/gaming.8950ba32f692a1916413.png",
+    "static/media/earphone.png": "/Online-Shop-React-AND-Tailwind/static/media/earphone.bf113e226fccb2d0d1aa.png",
+    "static/media/watch.png": "/Online-Shop-React-AND-Tailwind/static/media/watch.fcc1b6970324a0652ffc.png",
+    "static/media/slick.svg": "/Online-Shop-React-AND-Tailwind/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/Online-Shop-React-AND-Tailwind/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/Online-Shop-React-AND-Tailwind/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/Online-Shop-React-AND-Tailwind/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/Online-Shop-React-AND-Tailwind/index.html",
+    "main.e0bb6f27.css.map": "/Online-Shop-React-AND-Tailwind/static/css/main.e0bb6f27.css.map",
+    "main.b65731b4.js.map": "/Online-Shop-React-AND-Tailwind/static/js/main.b65731b4.js.map",
+    "453.4348f2cd.chunk.js.map": "/Online-Shop-React-AND-Tailwind/static/js/453.4348f2cd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e0bb6f27.css",
+    "static/js/main.b65731b4.js"
+  ]
+}
